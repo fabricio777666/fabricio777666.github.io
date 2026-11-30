@@ -1,0 +1,10 @@
+:root{color-scheme:dark;font-family:"Segoe UI",sans-serif;background:#111720;color:#edf3f1}
+body{margin:0 auto;max-width:48rem;padding:2rem clamp(1.25rem,5vw,4rem);line-height:1.65}
+header a,nav{display:flex;align-items:center;gap:.8rem;flex-wrap:wrap}
+header a{font-weight:650;text-decoration:none}
+a{color:#85e9bd}
+main{margin:4rem 0}
+h1{font-size:clamp(2.35rem,7vw,4.2rem);line-height:1.03;letter-spacing:-.045em}
+h2{font-size:1.35rem;margin-top:2.2rem}
+.lead{color:#acbdc4;font-size:1.22rem}
+footer{border-top:1px solid #394550;padding:1rem 0}
